@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swapot"
+version = "1.0.0"
+description = "Equal-weight point-cloud transport by projection-guided swaps"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+authors = [
+    {name = "Lingyun Qiu"},
+    {name = "Xuekai Jiang"},
+    {name = "Zheng'ao Liu"},
+    {name = "Shenwen Yu"},
+]
+maintainers = [{name = "Lingyun Qiu"}]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+cuda = ["torch>=2.6", "triton>=3.2; sys_platform == 'linux'"]
+imagenet = ["torch>=2.6", "torchvision>=0.21", "Pillow>=9"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2609.28035"
+
+[tool.setuptools.packages.find]
+where = ["src"]

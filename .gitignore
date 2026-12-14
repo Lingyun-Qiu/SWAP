@@ -1,0 +1,39 @@
+# Python bytecode and test/type-check caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environments
+.venv/
+venv/
+.env
+
+# OS and editor state
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Build products
+build/
+dist/
+*.egg-info/
+
+# Distribution archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.whl
+
+# Generated examples and local data
+outputs/
+data/
+*.npy
+*.npz
+*.pth

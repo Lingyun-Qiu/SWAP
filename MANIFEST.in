@@ -1,0 +1,7 @@
+include .gitignore
+include CHANGELOG.md
+include CITATION.bib
+recursive-include examples *.py
+recursive-include examples *.md
+recursive-include tests *.py
+include examples/toy_2d.png
